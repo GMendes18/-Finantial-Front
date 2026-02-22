@@ -45,9 +45,9 @@ export function MainLayout() {
   }
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg-primary)] flex overflow-x-hidden">
+    <div className="h-screen bg-[var(--color-bg-primary)] flex overflow-hidden">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col w-64 h-screen sticky top-0 bg-[var(--color-bg-secondary)] border-r border-[var(--color-surface-border)]">
+      <aside className="hidden lg:flex lg:flex-col w-64 flex-shrink-0 bg-[var(--color-bg-secondary)] border-r border-[var(--color-surface-border)]">
         {/* Logo */}
         <div className="p-6">
           <div className="flex items-center gap-3">
@@ -217,8 +217,8 @@ export function MainLayout() {
       </AnimatePresence>
 
       {/* Main Content */}
-      <main className="flex-1 min-w-0 overflow-x-hidden">
-        <div className="pt-16 lg:pt-0 min-h-screen overflow-x-hidden">
+      <main className="flex-1 min-w-0 overflow-y-auto overflow-x-hidden">
+        <div className="pt-16 lg:pt-0">
           <Outlet />
         </div>
       </main>
