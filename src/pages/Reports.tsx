@@ -11,8 +11,6 @@ import {
   PieChart,
   Pie,
   Cell,
-  LineChart,
-  Line,
   Area,
   AreaChart,
   Legend,
@@ -268,7 +266,7 @@ export function Reports() {
                             animationBegin={0}
                             animationDuration={900}
                           >
-                            {incomeData.map((entry, index) => (
+                            {incomeData.map((_entry, index) => (
                               <Cell key={`cell-${index}`} fill={`url(#pie-income-${index})`} stroke="none" />
                             ))}
                           </Pie>
@@ -317,7 +315,7 @@ export function Reports() {
                             animationBegin={0}
                             animationDuration={900}
                           >
-                            {expenseData.map((entry, index) => (
+                            {expenseData.map((_entry, index) => (
                               <Cell key={`cell-${index}`} fill={`url(#pie-expense-${index})`} stroke="none" />
                             ))}
                           </Pie>
